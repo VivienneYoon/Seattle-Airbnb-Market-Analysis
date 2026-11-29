@@ -28,7 +28,7 @@ An interactive dashboard was created using Tableau Public to present the analysi
 
 ## Live Dashboard
 
-[View the interactive Tableau Dashboard]((https://public.tableau.com/app/profile/vivienne.yoon/viz/AirBnbFullProject_17957596074780/Dashboard1))
+((https://public.tableau.com/app/profile/vivienne.yoon/viz/AirBnbFullProject_17957596074780/Dashboard1))
 
 ## Dataset
 
